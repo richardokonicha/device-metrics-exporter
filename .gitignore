@@ -8,3 +8,4 @@ gen
 bin
 internal/bin
 internal/slurm/sim/slurm-sim
+.gitignore
