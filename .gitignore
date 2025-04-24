@@ -1,5 +1,4 @@
 .venv
-.vscode
 build
 
 # documentation artifacts
@@ -13,4 +12,4 @@ _doxygen/
 _readthedocs/
 
 # avoid duplicating contributing.md due to conf.py
-docs/CHANGELOG.md
+docs/CHANGELOG.md.gitignore
