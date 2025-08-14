@@ -13,3 +13,4 @@ sw/nic/build/
 build
 dev.env
 rocprofilerclient/build/
+.gitignore
