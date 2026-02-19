@@ -16,3 +16,4 @@ dev.env
 rocprofilerclient/build/
 build/
 amdgpu-exporter-*/
+.gitignore
