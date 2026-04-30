@@ -22,9 +22,7 @@ BUILD/*
 SOURCES/*
 SPECS/*
 BUILDROOT/*
-.vscode
 .cline_storage
-.vscode
 asset-build/*
 .job.yml
 box.rb
@@ -36,3 +34,4 @@ test/pytest/*
 CLAUDE.md
 .claude/*
 .copilot/*
+.gitignore
